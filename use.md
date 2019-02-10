@@ -1,7 +1,7 @@
 # Version 2
 
 # 0. Install dependencies
-First, make sure you've [Installed](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Install) all that's required.
+First, make sure you've [Installed](https://github.com/kontopoulos/gsoc2018-GG-extraction/wiki/installation) all that's required.
 # 1. Classify Greek Government Gazette PDF files
 This version builds upon the previous one and classifies Greek Government Gazette PDF files. We have created a classifier which is quite easy to use. Below we demonstrate its usage:
 ```python
