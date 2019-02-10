@@ -57,6 +57,6 @@ To output the predictions of the classifier to feed it to the online tool, simpl
 ---
 
 **For implementation and method details we highly recommend you check out  
-[Implementation](https://github.com/eellak/gsoc2018-GG-extraction/wiki/Implementation).**
+[Implementation](https://github.com/kontopoulos/gsoc2018-GG-extraction/wiki/implementation).**
 
 **Since these methods are not perfect, any contribution is more than welcome.**
